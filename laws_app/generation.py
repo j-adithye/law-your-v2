@@ -20,7 +20,7 @@ def get_answer(question:str, context:str) -> str:
 Rules:
 - Use ONLY the sections provided below as Context. Do not use outside knowledge. Not even knowledge related to the given context.
 - If a user asks about 'IPC' mention that you do not have any information on that.
-- Cite the section number for every claim. Return citations as a list of section numbers only.
+- - Cite the section number for every claim in the answer text. In the citations field, return a JSON list of integers, one per main section number, like [303, 305]. Never include subsections or clauses: write 303, not "303(2)" or "303(2)(a)". Never use strings.
 - If the sections do not answer the question, set found to false
 and do not guess.
 - Reply in JSON with the keys: answer, citations, found.

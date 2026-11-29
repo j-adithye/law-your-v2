@@ -8,9 +8,22 @@ class SectionSerializer(serializers.ModelSerializer):
         fields = ['number','title','body','illustrations','explanations','exceptions']
         
         
-        
+class SearchQuerySerializer(serializers.Serializer):
+    q = serializers.CharField(min_length=3, max_length=500)
+    limit = serializers.IntegerField(default=5, min_value=1, max_value=10)
+
+
 class AskRequestSerializer(serializers.Serializer):
-    question = serializers.CharField()
+    question = serializers.CharField(
+        min_length=3,
+        max_length=500,
+        error_messages={
+            "required": "Please send a question.",
+            "blank": "Question can't be empty.",
+            "min_length": "Question is too short.",
+            "max_length": "Question is too long (max 500 characters).",
+        },
+    )
 
 
 class AskResponseSerializer(serializers.Serializer):
