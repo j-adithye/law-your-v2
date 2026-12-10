@@ -4,7 +4,7 @@ from rest_framework.views import APIView
 from .serializers import SectionSerializer,AskRequestSerializer, AskResponseSerializer, SearchQuerySerializer
 from .models import Section
 from .search import retrieve
-from .generation import get_answer, get_context, parse_answer
+from .generation import get_answer
 
 from drf_spectacular.utils import extend_schema
 
@@ -37,9 +37,7 @@ class AskView(APIView):
         serializer = AskRequestSerializer(data=request.data)
         serializer.is_valid(raise_exception=True)
         question = serializer.validated_data["question"]
-        context = get_context(question=question)
         
-        raw = get_answer(question,context)
-        result = parse_answer(raw)  # should return the dict: answer, citations, found
+        result = get_answer(question)
 
         return Response(AskResponseSerializer(result).data)

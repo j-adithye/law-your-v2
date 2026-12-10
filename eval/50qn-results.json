@@ -1,0 +1,122 @@
+[
+  {
+    "id": "d01",
+    "type": "direct",
+    "question": "What is the punishment for murder?",
+    "expected": [
+      103
+    ],
+    "retrieved": [
+      103,
+      104,
+      109,
+      105,
+      140
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      103,
+      104
+    ],
+    "answer": "Whoever commits murder shall be punished with death or imprisonment for life, and shall also be liable to fine. When a group of five or more persons acting in concert commits murder on the ground of race, caste or community, sex, place of birth, language, personal belief or any other similar ground each member of such group shall be punished with death or with imprisonment for life, and shall also be liable to fine.",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "d02",
+    "type": "direct",
+    "question": "What is the definition of theft?",
+    "expected": [
+      303
+    ],
+    "retrieved": [
+      303,
+      304,
+      305,
+      309,
+      317
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": false,
+    "citations": [],
+    "answer": "",
+    "answer_ok": false,
+    "grounded": null,
+    "error": null
+  },
+  {
+    "id": "d04",
+    "type": "direct",
+    "question": "What does the BNS say about culpable homicide?",
+    "expected": [
+      100
+    ],
+    "retrieved": [
+      100,
+      105,
+      101,
+      102,
+      110
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      100
+    ],
+    "answer": "Whoever causes death by doing an act with the intention of causing death, or with the intention of causing such bodily injury as is likely to cause death, or with the knowledge that he is likely by such act to cause death, commits the offence of culpable homicide. A person who causes bodily injury to another who is labouring under a disorder, disease or bodily infirmity, and thereby accelerates the death of that other, shall be deemed to have caused his death. Where death is caused by bodily injury, the person who causes such bodily injury shall be deemed to have caused the death, although by resorting to proper remedies and skilful treatment the death might have been prevented. The causing of the death of a child in the mother’s womb is not homicide. But it may amount to culpable homicide to cause the death of a living child, if any part of that child has been brought forth, though the child may not have breathed or been completely born.",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "d05",
+    "type": "direct",
+    "question": "What is the punishment for robbery?",
+    "expected": [
+      309
+    ],
+    "retrieved": [
+      309,
+      311,
+      313,
+      254,
+      310
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": false,
+    "citations": [],
+    "answer": "",
+    "answer_ok": false,
+    "grounded": null,
+    "error": null
+  },
+  {
+    "id": "d06",
+    "type": "direct",
+    "question": "What is dacoity?",
+    "expected": [
+      310
+    ],
+    "retrieved": [
+      310,
+      311,
+      254,
+      317,
+      312
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": false,
+    "citations": [],
+    "answer": "",
+    "answer_ok": false,
+    "grounded": null,
+    "error": null
+  }
+]
