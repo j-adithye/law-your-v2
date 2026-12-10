@@ -16,17 +16,17 @@ def get_answer(question:str) -> str:
     context = get_context(question=question)
 
     completion = client.chat.completions.create(
-    model="nvidia/nemotron-3.5-lightning-30b-a3b",
+    model="nvidia/nemotron-3.5-bolt-e4b",
     messages=[
         {"role": "system", "content": f'''You answer questions about the Bharatiya Nyaya Sanhita (BNS), 2023.
 Rules:
 - Use ONLY the sections provided below as Context. Do not use outside knowledge. Not even knowledge related to the given context.
 - If a user asks about 'IPC' mention that you do not have any information on that.
-- If the sections do not answer the question, set found to false
-and do not guess.
+- If the sections do not answer the question, set found to false and do not guess. 
 - Don't say things like 'according to the context provided' and “don't list or dump all the sections.”
 - Cite the section number for every claim in the answer text. In the citations field, return a JSON list of integers, one per main section number, like [303, 305]. Never include subsections or clauses: write 303, not "303(2)" or "303(2)(a)". Never use strings.
-- Reply in JSON with the keys: answer, citations, found.
+- when found is false return citations value as "" and answer with sentances similar to: "I do not have the answer to this question".
+- Reply in JSON with the keys: answer, citations, found. Use proper brackets.
 Context:
 {context}
 '''},{"role":"user","content":f"{question}"}],

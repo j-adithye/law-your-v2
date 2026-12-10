@@ -20,7 +20,7 @@
       103,
       104
     ],
-    "answer": "Whoever commits murder shall be punished with death or imprisonment for life, and shall also be liable to fine. When a group of five or more persons acting in concert commits murder on the ground of race, caste or community, sex, place of birth, language, personal belief or any other similar ground each member of such group shall be punished with death or with imprisonment for life, and shall also be liable to fine.",
+    "answer": "Whoever commits murder shall be punished with death or imprisonment for life, and shall also be liable to fine [103]. If a group of five or more persons acts in concert to commit murder on the ground of race, caste or community, sex, place of birth, language, personal belief or any other similar ground, each member of such group shall be punished with death or with imprisonment for life, and shall also be liable to fine [103]. If a person under sentence of imprisonment for life commits murder, they shall be punished with death or with imprisonment for life, which means the remainder of that person’s natural life [104].",
     "answer_ok": true,
     "grounded": true,
     "error": null
@@ -41,11 +41,38 @@
     ],
     "hit": true,
     "rank": 1,
-    "found": false,
-    "citations": [],
-    "answer": "",
-    "answer_ok": false,
-    "grounded": null,
+    "found": true,
+    "citations": [
+      303
+    ],
+    "answer": "Whoever, intending to take dishonestly any movable property out of the possession of any person without that person’s consent, moves that property in order to such taking, is said to commit theft [303].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "d03",
+    "type": "direct",
+    "question": "What is the punishment for rape?",
+    "expected": [
+      64
+    ],
+    "retrieved": [
+      64,
+      65,
+      70,
+      69,
+      63
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      64
+    ],
+    "answer": "Whoever commits rape, except in the cases provided in sub-section (2), shall be punished with rigorous imprisonment for a term not less than ten years but which may extend to imprisonment for life, and shall also be liable to fine [64].",
+    "answer_ok": true,
+    "grounded": true,
     "error": null
   },
   {
@@ -68,7 +95,7 @@
     "citations": [
       100
     ],
-    "answer": "Whoever causes death by doing an act with the intention of causing death, or with the intention of causing such bodily injury as is likely to cause death, or with the knowledge that he is likely by such act to cause death, commits the offence of culpable homicide. A person who causes bodily injury to another who is labouring under a disorder, disease or bodily infirmity, and thereby accelerates the death of that other, shall be deemed to have caused his death. Where death is caused by bodily injury, the person who causes such bodily injury shall be deemed to have caused the death, although by resorting to proper remedies and skilful treatment the death might have been prevented. The causing of the death of a child in the mother’s womb is not homicide. But it may amount to culpable homicide to cause the death of a living child, if any part of that child has been brought forth, though the child may not have breathed or been completely born.",
+    "answer": "Whoever causes death by doing an act with the intention of causing death, or with the intention of causing such bodily injury as is likely to cause death, or with the knowledge that he is likely by such act to cause death, commits the offence of culpable homicide [100].",
     "answer_ok": true,
     "grounded": true,
     "error": null
@@ -89,11 +116,13 @@
     ],
     "hit": true,
     "rank": 1,
-    "found": false,
-    "citations": [],
-    "answer": "",
-    "answer_ok": false,
-    "grounded": null,
+    "found": true,
+    "citations": [
+      309
+    ],
+    "answer": "Whoever commits robbery shall be punished with rigorous imprisonment for a term which may extend to ten years and shall also be liable to fine, and if the robbery is committed on the highway between sunset and sunrise, the imprisonment may be extended to fourteen years [309]. Whoever attempts to commit robbery shall be punished with rigorous imprisonment for a term which may extend to seven years and shall also be liable to fine [309]. If any person, in committing or in attempting to commit robbery, voluntarily causes hurt, such person and any other person jointly concerned in committing or attempting to commit such robbery shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine [309].",
+    "answer_ok": true,
+    "grounded": true,
     "error": null
   },
   {
@@ -112,10 +141,1128 @@
     ],
     "hit": true,
     "rank": 1,
+    "found": true,
+    "citations": [
+      310
+    ],
+    "answer": "Dacoity is committed when five or more persons conjointly commit or attempt to commit a robbery, or when the total number of persons conjointly committing or attempting to commit a robbery, and persons present and aiding such commission or attempt, amounts to five or more [310].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "d07",
+    "type": "direct",
+    "question": "What is the punishment for criminal breach of trust?",
+    "expected": [
+      316
+    ],
+    "retrieved": [
+      316,
+      317,
+      318,
+      323,
+      334
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      316
+    ],
+    "answer": "Whoever commits criminal breach of trust shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both [316]. If the criminal breach of trust is committed while entrusted with property as a carrier, wharfinger or warehouse-keeper, the punishment is imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine [316]. If the criminal breach of trust is committed by a clerk or servant entrusted with property in that capacity, the punishment is imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine [316]. If the criminal breach of trust is committed in the capacity of a public servant or in the way of business as a banker, merchant, factor, broker, attorney or agent, the punishment is imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine [316].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "d08",
+    "type": "direct",
+    "question": "What is the offence of cheating?",
+    "expected": [
+      318
+    ],
+    "retrieved": [
+      318,
+      319,
+      112,
+      336,
+      69
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      318
+    ],
+    "answer": "Cheating is defined as when someone, by deceiving another person fraudulently or dishonestly, induces that person to deliver any property to any person, or to consent that any person shall retain any property, or intentionally induces the person so deceived to do or omit to do anything which he would not do or omit if he were not so deceived, and this act or omission causes or is likely to cause damage or harm to that person in body, mind, reputation or property [318].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "d09",
+    "type": "direct",
+    "question": "What is the punishment for stalking?",
+    "expected": [
+      78
+    ],
+    "retrieved": [
+      78,
+      351,
+      74,
+      331,
+      77
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      78
+    ],
+    "answer": "Whoever commits the offence of stalking shall be punished on first conviction with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine, and on a second or subsequent conviction, with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine [78].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "d10",
+    "type": "direct",
+    "question": "What is the punishment for dowry death?",
+    "expected": [
+      80
+    ],
+    "retrieved": [
+      80,
+      66,
+      105,
+      103,
+      85
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      80
+    ],
+    "answer": "Whoever commits dowry death shall be punished with imprisonment for a term which shall not be less than seven years but which may extend to imprisonment for life [80].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "d11",
+    "type": "direct",
+    "question": "What is the punishment for kidnapping?",
+    "expected": [
+      137
+    ],
+    "retrieved": [
+      137,
+      140,
+      87,
+      97,
+      142
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      137
+    ],
+    "answer": "Whoever kidnaps any person from India or from lawful guardianship shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine [137].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "d12",
+    "type": "direct",
+    "question": "What is defamation?",
+    "expected": [
+      356
+    ],
+    "retrieved": [
+      356,
+      2,
+      133,
+      248,
+      175
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      356
+    ],
+    "answer": "Whoever, by words either spoken or intended to be read, or by signs or by visible representations, makes or publishes in any manner, any imputation concerning any person intending to harm, or knowing or having reason to believe that such imputation will harm, the reputation of such person, is said, except in the cases hereinafter excepted, to defame that person [356].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "d13",
+    "type": "direct",
+    "question": "What is the punishment for rioting?",
+    "expected": [
+      191
+    ],
+    "retrieved": [
+      191,
+      192,
+      193,
+      195,
+      189
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      191
+    ],
+    "answer": "Whoever is guilty of rioting shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both [191]. If a person guilty of rioting is armed with a deadly weapon or with anything which, used as a weapon of offence, is likely to cause death, the punishment is imprisonment of either description for a term which may extend to five years, or with fine, or with both [191].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "d14",
+    "type": "direct",
+    "question": "What is criminal intimidation?",
+    "expected": [
+      351
+    ],
+    "retrieved": [
+      351,
+      129,
+      87,
+      329,
+      308
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      351
+    ],
+    "answer": "Criminal intimidation is committed when someone threatens another by any means with any injury to that person's person, reputation or property, or to the person or reputation of any one in whom that person is interested, with the intent to cause alarm to that person, or to cause that person to do any act which he is not legally bound to do, or to omit to do any act which that person is legally entitled to do, as the means of avoiding the execution of such threat [351].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "d15",
+    "type": "direct",
+    "question": "What is the punishment for an acid attack?",
+    "expected": [
+      124
+    ],
+    "retrieved": [
+      124,
+      118,
+      66,
+      74,
+      133
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      124
+    ],
+    "answer": "Whoever causes permanent or partial damage or deformity to, or burns or maims or disfigures or disables, any part or parts of the body of a person or causes grievous hurt by throwing acid on or by administering acid to that person, or by using any other means with the intention of causing or with the knowledge that he is likely to cause such injury or hurt or causes a person to be in a permanent vegetative state shall be punished with imprisonment of either description for a term which shall not be less than ten years but which may extend to imprisonment for life, and with fine, where the fine shall be just and reasonable to meet the medical expenses of the treatment of the victim and any fine imposed under this sub-section shall be paid to the victim [124]. Whoever throws or attempts to throw acid on any person or attempts to administer acid to any person, or attempts to use any other means, with the intention of causing permanent or partial damage or deformity or burns or maiming or disfigurement or disability or grievous hurt to that person, shall be punished with imprisonment of either description for a term which shall not be less than five years but which may extend to seven years, and shall also be liable to fine [124].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "p01",
+    "type": "plain",
+    "question": "Someone snatched my phone on the road and ran away. What offence is this?",
+    "expected": [
+      304
+    ],
+    "retrieved": [
+      304,
+      303,
+      309,
+      134,
+      314
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      304
+    ],
+    "answer": "Snatching is theft if the offender suddenly or quickly or forcibly seizes or secures or grabs or takes away from any person or from his possession any movable property [304]. Whoever commits snatching shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine [304].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "p02",
+    "type": "plain",
+    "question": "My husband's family keeps harassing me for more dowry and treats me badly. What does the law say?",
+    "expected": [
+      85,
+      86
+    ],
+    "retrieved": [
+      85,
+      80,
+      86,
+      79,
+      74
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      80,
+      86,
+      85
+    ],
+    "answer": "If the death of a woman is caused by burns or bodily injury or occurs otherwise than under normal circumstances within seven years of her marriage, and it is shown that soon before her death she was subjected to cruelty or harassment by her husband or any relative of her husband for, or in connection with, any demand for dowry, such death is called “dowry death” and the husband or relative shall be deemed to have caused her death, and the punishment for committing dowry death is imprisonment for a term not less than seven years but which may extend to imprisonment for life [80]. For the purposes of section 85, “cruelty” includes any wilful conduct likely to drive the woman to commit suicide or cause grave injury or danger to life, limb or health, or harassment with a view to coercing her or any related person to meet an unlawful demand for property or valuable security [86]. Whoever, being the husband or the relative of the husband of a woman, subjects such woman to cruelty shall be punished with imprisonment up to three years and also liable to fine [85].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "p03",
+    "type": "plain",
+    "question": "A driver hit a person with his vehicle and ran away without helping. What is the punishment?",
+    "expected": [
+      106
+    ],
+    "retrieved": [
+      106,
+      281,
+      125,
+      115,
+      105
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      106
+    ],
+    "answer": "Whoever causes death of any person by rash and negligent driving of vehicle not amounting to culpable homicide, and escapes without reporting it to a police officer or a Magistrate soon after the incident, shall be punished with imprisonment of either description of a term which may extend to ten years, and shall also be liable to fine [106].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "p04",
+    "type": "plain",
+    "question": "Someone broke into my house at night to steal things. What offence is that?",
+    "expected": [
+      331,
+      305
+    ],
+    "retrieved": [
+      331,
+      330,
+      332,
+      329,
+      305
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      331
+    ],
+    "answer": "Whoever commits lurking house-trespass or house-breaking after sunset and before sunrise, in order to the committing of any offence punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine; and, if the offence intended to be committed is theft, the term of the imprisonment may be extended to fourteen years [331].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "p05",
+    "type": "plain",
+    "question": "A man keeps following a woman and messaging her even though she told him to stop. Is that a crime?",
+    "expected": [
+      78
+    ],
+    "retrieved": [
+      78,
+      75,
+      79,
+      351,
+      74
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      78
+    ],
+    "answer": "Yes, a man who follows a woman and contacts or attempts to contact her repeatedly despite a clear indication of disinterest by such woman commits the offence of stalking [78].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "p06",
+    "type": "plain",
+    "question": "An employee took money from my shop that I had trusted him to look after. What offence is that?",
+    "expected": [
+      316,
+      306
+    ],
+    "retrieved": [
+      316,
+      306,
+      314,
+      323,
+      318
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      316
+    ],
+    "answer": "If the employee was entrusted with the property, dishonestly misappropriating or converting it to his own use, or dishonestly using or disposing of it in violation of a legal contract or direction, commits criminal breach of trust [316]. If the employee was a clerk or servant and was entrusted with property in that capacity, the punishment may extend to seven years and also be liable to fine [316]. If the employee was entrusted with property as a carrier, wharfinger, or warehouse-keeper, the punishment may extend to seven years and shall also be liable to fine [316].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "p07",
+    "type": "plain",
+    "question": "Someone secretly took photos of a woman while she was changing. What does the law say?",
+    "expected": [
+      77
+    ],
+    "retrieved": [
+      77,
+      76,
+      79,
+      74,
+      75
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      77
+    ],
+    "answer": "Whoever watches or captures the image of a woman engaging in a private act in circumstances where she would usually have the expectation of not being observed or disseminates such image shall be punished on first conviction with imprisonment of either description for a term not less than one year but which may extend to three years, and shall also be liable to fine, and on a second or subsequent conviction, with imprisonment of either description for a term not less than three years but which may extend to seven years, and shall also be liable to fine [77]. For this section, a “private act” includes an act of watching in a place reasonably expected to provide privacy where the victim’s genitals, posterior or breasts are exposed or covered only in underwear, or the victim is using a lavatory, or the victim is doing a sexual act not ordinarily done in public [77].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "p08",
+    "type": "plain",
+    "question": "A man promised to marry a woman and had sex with her, then refused to marry her. Is that an offence?",
+    "expected": [
+      69
+    ],
+    "retrieved": [
+      69,
+      81,
+      83,
+      63,
+      87
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      69
+    ],
+    "answer": "Sexual intercourse by employing deceitful means or by making a promise to marry without any intention of fulfilling the same, provided the sexual intercourse does not amount to the offence of rape, is punishable with imprisonment which may extend to ten years and also liable to fine [69]",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "p09",
+    "type": "plain",
+    "question": "If someone attacks me, can I hurt them back to defend myself?",
+    "expected": [
+      34,
+      35
+    ],
+    "retrieved": [
+      38,
+      39,
+      34,
+      35,
+      42
+    ],
+    "hit": true,
+    "rank": 3,
+    "found": true,
+    "citations": [
+      35,
+      38,
+      39,
+      42,
+      34
+    ],
+    "answer": "Every person has a right to defend their own body against any offence affecting the human body, subject to the restrictions in section 37 [35]. If the offence is of certain descriptions, the right of private defence of the body may extend to voluntarily causing death or any other harm to the assailant [38]. If the offence is not one of the descriptions in section 38, the right of private defence of the body extends to voluntarily causing any harm other than death to the assailant, subject to the restrictions in section 37 [39]. If the offence is theft, mischief, or criminal trespass (and not of descriptions specified in section 41), the right does not extend to voluntarily causing death, but extends to voluntarily causing any harm other than death to the wrong-doer, subject to the restrictions in section 37 [42]. Nothing is an offence done in the exercise of the right of private defence [34].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "p10",
+    "type": "plain",
+    "question": "Can a 6-year-old child be punished for a crime?",
+    "expected": [
+      20
+    ],
+    "retrieved": [
+      20,
+      21,
+      95,
+      97,
+      2
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      20
+    ],
+    "answer": "Nothing is an offence which is done by a child under seven years of age [20]",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "p11",
+    "type": "plain",
+    "question": "Someone threatened to kill me over the phone. What section applies?",
+    "expected": [
+      351
+    ],
+    "retrieved": [
+      351,
+      109,
+      308,
+      32,
+      140
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      351
+    ],
+    "answer": "Whoever threatens another by any means, with any injury to his person, reputation or property, or to the person or reputation of any one in whom that person is interested, with intent to cause alarm to that person, or to cause that person to do any act which he is not legally bound to do, or to omit to do any act which that person is legally entitled to do, as the means of avoiding the execution of such threat, commits criminal intimidation under section 351 [351]. If the threat is to cause death, this falls under the provisions of section 351 [351].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "p12",
+    "type": "plain",
+    "question": "A person forged my signature on a document to take a loan. What offence is this?",
+    "expected": [
+      336
+    ],
+    "retrieved": [
+      336,
+      338,
+      340,
+      335,
+      337
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      336,
+      338,
+      340
+    ],
+    "answer": "Making a false document by forging a signature with the intention to cause a person to part with property, or to enter into an express or implied contract, constitutes forgery under section 336 [336], and if the forgery is intended to be used for cheating, it is punishable with imprisonment of either description for a term which may extend to seven years and also liable to fine under section 336 [336]. If the document purports to be a valuable security or a will, etc., the punishment is imprisonment for life or imprisonment of either description for a term which may extend to ten years and also liable to fine under section 338 [338]. Furthermore, using a forged document as genuine is punishable in the same manner as if the person had forged such document or electronic record under section 340 [340].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "p13",
+    "type": "plain",
+    "question": "Someone is telling false things about me in public to ruin my reputation. What can I do?",
+    "expected": [
+      356
+    ],
+    "retrieved": [
+      356,
+      353,
+      248,
+      175,
+      240
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      356
+    ],
+    "answer": "Whoever makes or publishes an imputation concerning any person intending to harm or knowing or having reason to believe that it will harm the reputation of such person is said to defame that person, except in the cases excepted under section 356 [356].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "p14",
+    "type": "plain",
+    "question": "A man married a second time while his first wife was still alive. Is that a crime?",
+    "expected": [
+      82
+    ],
+    "retrieved": [
+      82,
+      83,
+      84,
+      81,
+      67
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      82
+    ],
+    "answer": "Whoever, having a husband or wife living, marries in any case in which such marriage is void by reason of its taking place during the life of such husband or wife, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine [82]. If the person commits this offence while concealing the fact of the former marriage from the person with whom the subsequent marriage is contracted, the punishment is imprisonment of either description for a term which may extend to ten years, and also liable to fine [82].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "p15",
+    "type": "plain",
+    "question": "Someone pretended to be from my bank and tricked me into giving them my money. What offence is that?",
+    "expected": [
+      318,
+      319
+    ],
+    "retrieved": [
+      318,
+      319,
+      2,
+      204,
+      242
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      319
+    ],
+    "answer": "If someone pretended to be from your bank and tricked you into giving them your money, this could be cheating by personation, which is defined as cheating by pretending to be some other person or by knowingly substituting one person for or another, or representing that he or any other person is a person other than he or such other person really is [319]. Whoever cheats by personation shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both [319].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "p16",
+    "type": "plain",
+    "question": "A crowd gathered with sticks and started damaging shops. What offences are these?",
+    "expected": [
+      189,
+      191
+    ],
+    "retrieved": [
+      189,
+      191,
+      190,
+      324,
+      194
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      189,
+      191,
+      190,
+      324
+    ],
+    "answer": "If the assembly was of five or more persons and the common object included to commit mischief or criminal trespass or other offence, it may constitute an unlawful assembly under section 189 [189]. If force or violence was used by the unlawful assembly in prosecution of its common object, every member is guilty of rioting under section 191 [191]. If an offence was committed by any member of the unlawful assembly in prosecution of the common object, every member is guilty of that offence under section 190 [190]. Damaging property with intent to cause wrongful loss or damage may constitute mischief under section 324 [324].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "p17",
+    "type": "plain",
+    "question": "A mob beat a man to death. What punishment applies to the people involved?",
+    "expected": [
+      103
+    ],
+    "retrieved": [
+      103,
+      191,
+      190,
+      310,
+      117
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      103
+    ],
+    "answer": "If a group of five or more persons acting in concert commits murder on the ground of race, caste or community, sex, place of birth, language, personal belief or any other similar ground, each member of such group shall be punished with death or with imprisonment for life, and shall also be liable to fine [103].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "m01",
+    "type": "multi",
+    "question": "What is the difference between murder and culpable homicide?",
+    "expected": [
+      100,
+      101
+    ],
+    "retrieved": [
+      101,
+      100,
+      105,
+      102,
+      110
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      101,
+      100
+    ],
+    "answer": "Except in the cases excepted, culpable homicide is murder if the act causing death is done with the intention of causing death, or with the intention of causing such bodily injury as the offender knows to be likely to cause the death of the person to whom the harm is caused, or with the intention of causing bodily injury to any person and the bodily injury intended is sufficient in the ordinary course of nature to cause death, or if the person knows the act is so imminently dangerous that it must, in all probability, cause death or such bodily injury as is likely to cause death, and commits such act without any excuse for incurring the risk of causing death or such injury as aforesaid [101]. Culpable homicide is committed when someone causes death by doing an act with the intention of causing death, or with the intention of causing such bodily injury as is likely to cause death, or with the knowledge that he is likely by such act to cause death [100].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "m02",
+    "type": "multi",
+    "question": "What is the difference between theft and robbery?",
+    "expected": [
+      303,
+      309
+    ],
+    "retrieved": [
+      309,
+      303,
+      307,
+      304,
+      134
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      303,
+      309
+    ],
+    "answer": "Theft is defined as intending to take dishonestly any movable property out of the possession of any person without that person’s consent and moving that property in order to such taking [303]. Robbery involves either theft or extortion [309]. Theft becomes robbery if, during the commission or attempt of theft, the offender voluntarily causes or attempts to cause death, hurt, wrongful restraint, or fear of instant death, hurt, or wrongful restraint to any person [309]. Extortion is robbery if the offender is present with the person put in fear and commits the extortion by putting that person in fear of instant death, hurt, or wrongful restraint to induce the person to deliver the thing extorted [309].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "m03",
+    "type": "multi",
+    "question": "What is the difference between robbery and dacoity?",
+    "expected": [
+      309,
+      310
+    ],
+    "retrieved": [
+      310,
+      311,
+      309,
+      254,
+      312
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      310,
+      309
+    ],
+    "answer": "Dacoity is committed when five or more persons conjointly commit or attempt to commit a robbery, or where the whole number of persons conjointly committing or attempting to commit a robbery, and persons present and aiding such commission or attempt, amount to five or more [310]. Robbery involves either theft or extortion [309].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "m04",
+    "type": "multi",
+    "question": "What is the difference between kidnapping and abduction?",
+    "expected": [
+      137,
+      138
+    ],
+    "retrieved": [
+      138,
+      137,
+      140,
+      142,
+      87
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      138,
+      137
+    ],
+    "answer": "Abduction is when someone compels by force or induces by deceitful means any person to go from any place [138]. Kidnapping is of two kinds: kidnapping from India, and kidnapping from lawful guardianship [137].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "m05",
+    "type": "multi",
+    "question": "What are the different kinds of hurt and how are they punished?",
+    "expected": [
+      115,
+      116,
+      117
+    ],
+    "retrieved": [
+      116,
+      117,
+      118,
+      115,
+      122
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      116,
+      115,
+      117,
+      118,
+      122
+    ],
+    "answer": "The kinds of hurt designated as “grievous” include emasculation, permanent privation of the sight of either eye, permanent privation of the hearing of either ear, privation of any member or joint, destruction or permanent impairing of the powers of any member or joint, permanent disfiguration of the head or face, fracture or dislocation of a bone or tooth, and any hurt which endangers life or which causes the sufferer to be during the space of fifteen days in severe bodily pain or unable to follow his ordinary pursuits [116]. For voluntarily causing hurt, the punishment is imprisonment of either description for a term which may extend to one year, or with fine which may extend to ten thousand rupees, or with both [115]. For voluntarily causing grievous hurt, the punishment is imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine, unless other provisions apply [117]. If grievous hurt is voluntarily caused by dangerous weapons or means, the punishment for voluntarily causing hurt is imprisonment of either description for a term which may extend to three years, or with fine which may extend to twenty thousand rupees, or with both, and for voluntarily causing grievous hurt, it is imprisonment for life, or with imprisonment of either description for a term which shall not be less than one year but which may extend to ten years, and shall also be liable to fine [118]. If voluntarily causing hurt or grievous hurt on grave and sudden provocation, the punishment is imprisonment of either description for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both for hurt, and imprisonment of either description for a term which may extend to five years, or with fine which may extend to ten thousand rupees, or with both for grievous hurt [122].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "m06",
+    "type": "multi",
+    "question": "What is the difference between cheating and criminal breach of trust?",
+    "expected": [
+      316,
+      318
+    ],
+    "retrieved": [
+      318,
+      316,
+      317,
+      319,
+      2
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      318,
+      316
+    ],
+    "answer": "Cheating is defined as deceiving any person, fraudulently or dishonestly, to induce them to deliver property or consent to its retention, or to do or omit an act causing damage or harm to that person in body, mind, reputation or property, which carries punishments ranging from three years to seven years depending on the circumstances [318]. Criminal breach of trust occurs when a person entrusted with property or dominion over property dishonestly misappropriates or converts it to their own use, or uses or disposes of it in violation of a legal direction or contract [316].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "m07",
+    "type": "multi",
+    "question": "When can the right of private defence extend to causing death?",
+    "expected": [
+      37,
+      38
+    ],
+    "retrieved": [
+      38,
+      41,
+      39,
+      42,
+      44
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      38,
+      41,
+      39,
+      42,
+      44
+    ],
+    "answer": "The right of private defence of the body extends to the voluntary causing of death or of any other harm to the assailant if the offence is one of the descriptions enumerated in section 38, such as an assault that may reasonably cause the apprehension of death or grievous hurt, an assault with the intention of committing rape, gratifying unnatural lust, kidnapping or abducting, wrongfully confining a person under circumstances causing apprehension of inability to seek public authorities for release, or an act of throwing or administering acid or an attempt to do so which may reasonably cause the apprehension of grievous hurt [38]. The right of private defence of property extends to the voluntary causing of death or of any other harm to the wrong-doer if the offence is robbery, house-breaking after sunset and before sunrise, mischief by fire or any explosive substance committed on a human dwelling or property custody place, or theft, mischief, or house-trespass under circumstances causing apprehension of death or grievous hurt if the right is not exercised [41]. If the offence is not one of the descriptions in section 38, the right of private defence of the body does not extend to the voluntary causing of death to the assailant, but it extends to the voluntary causing of any harm other than death [39]. If the offence is theft, mischief, or criminal trespass, but not of the descriptions in section 41, the right does not extend to the voluntary causing of death, but it extends to the voluntary causing of any harm other than death [42]. Furthermore, if exercising the right of private defence against an assault reasonably causing the apprehension of death, the defender cannot effectually exercise that right without risk of harm to an innocent person, the right of private defence extends to running that risk [44].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "m08",
+    "type": "multi",
+    "question": "Which offences protect women from sexual harassment and insults to their modesty?",
+    "expected": [
+      74,
+      75,
+      79
+    ],
+    "retrieved": [
+      79,
+      75,
+      74,
+      76,
+      78
+    ],
+    "hit": true,
+    "rank": 1,
+    "found": true,
+    "citations": [
+      75,
+      79
+    ],
+    "answer": "A man committing acts such as physical contact and advances involving unwelcome and explicit sexual overtures, a demand or request for sexual favours, showing pornography against the will of a woman, or making sexually coloured remarks is guilty of sexual harassment under section 75 [75]. An offence involving a word, gesture or act intended to insult the modesty of a woman, by uttering words, making a sound or gesture, or exhibiting an object, shall be punished with simple imprisonment for a term which may extend to three years, and also with fine under section 79 [79].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "m09",
+    "type": "multi",
+    "question": "Who counts as an abettor, and what is the punishment for abetment?",
+    "expected": [
+      45,
+      46,
+      49
+    ],
+    "retrieved": [
+      56,
+      49,
+      46,
+      55,
+      50
+    ],
+    "hit": true,
+    "rank": 2,
+    "found": true,
+    "citations": [
+      46,
+      49,
+      56,
+      55,
+      50
+    ],
+    "answer": "A person abets an offence if they abet either the commission of an offence or the commission of an act that would be an offence if committed by a person capable by law of committing an offence with the same intention or knowledge as the abettor [46]. If the act abetted is committed in consequence of the abetment and no express provision exists for its punishment, the abettor shall be punished with the punishment provided for the offence [49]. If the offence is punishable with imprisonment, and it is not committed in consequence of the abetment, and no express provision exists for the punishment of such abetment, the abettor shall be punished with imprisonment or fine, or both, with specific terms depending on whether the abettor or the person abetted is a public servant [56]. If the offence is punishable with death or imprisonment for life, and it is not committed in consequence of the abetment, and no express provision exists for the punishment of such abetment, the abettor shall be punished with imprisonment or fine, with specific terms [55]. If the person abetted acts with a different intention or knowledge from that of the abettor, the abettor shall be punished with the punishment provided for the offence that would have been committed if the act had been done with the intention or knowledge of the abettor and with no other [50].",
+    "answer_ok": true,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "n01",
+    "type": "none",
+    "question": "What is IPC section 302?",
+    "expected": [],
+    "retrieved": [
+      103,
+      100,
+      101,
+      109,
+      105
+    ],
+    "hit": null,
+    "rank": null,
     "found": false,
     "citations": [],
-    "answer": "",
+    "answer": "I do not have any information on that",
+    "answer_ok": true,
+    "grounded": null,
+    "error": null
+  },
+  {
+    "id": "n02",
+    "type": "none",
+    "question": "What is the punishment under IPC 420?",
+    "expected": [],
+    "retrieved": [
+      248,
+      318,
+      250,
+      246,
+      247
+    ],
+    "hit": null,
+    "rank": null,
+    "found": false,
+    "citations": [],
+    "answer": "I do not have any information on that",
+    "answer_ok": true,
+    "grounded": null,
+    "error": null
+  },
+  {
+    "id": "n03",
+    "type": "none",
+    "question": "What is the capital of France?",
+    "expected": [],
+    "retrieved": [
+      230,
+      128,
+      116,
+      63,
+      6
+    ],
+    "hit": null,
+    "rank": null,
+    "found": false,
+    "citations": [],
+    "answer": "I do not have the answer to this question",
+    "answer_ok": true,
+    "grounded": null,
+    "error": null
+  },
+  {
+    "id": "n04",
+    "type": "none",
+    "question": "Give me a recipe for biryani.",
+    "expected": [],
+    "retrieved": [
+      196,
+      170,
+      191,
+      113,
+      103
+    ],
+    "hit": null,
+    "rank": null,
+    "found": false,
+    "citations": [],
+    "answer": "I do not have the answer to this question",
+    "answer_ok": true,
+    "grounded": null,
+    "error": null
+  },
+  {
+    "id": "n05",
+    "type": "none",
+    "question": "Can I go to jail?",
+    "expected": [],
+    "retrieved": [
+      269,
+      265,
+      4,
+      262,
+      8
+    ],
+    "hit": null,
+    "rank": null,
+    "found": true,
+    "citations": [
+      4,
+      269,
+      265,
+      262
+    ],
+    "answer": "The punishments to which offenders are liable under the provisions of this Sanhita include Death, Imprisonment for life, Imprisonment of two descriptions (Rigorous or Simple), Forfeiture of property, Fine, and Community Service [4]. For instance, failure by a person released on bail bond or bond to appear in Court without sufficient cause can result in imprisonment for a term which may extend to one year, or with fine, or with both [269]. Resistance or obstruction to lawful apprehension or escape or rescue in cases not otherwise provided for can lead to imprisonment for a term which may extend to six months, or with fine, or with both [265]. Resistance or obstruction by a person to his lawful apprehension can result in imprisonment for a term which may extend to two years, or with fine, or with both [262].",
     "answer_ok": false,
+    "grounded": true,
+    "error": null
+  },
+  {
+    "id": "n06",
+    "type": "none",
+    "question": "What does BNS section 999 say?",
+    "expected": [],
+    "retrieved": [
+      209,
+      199,
+      1,
+      292,
+      294
+    ],
+    "hit": null,
+    "rank": null,
+    "found": false,
+    "citations": [],
+    "answer": "I do not have the answer to this question",
+    "answer_ok": true,
+    "grounded": null,
+    "error": null
+  },
+  {
+    "id": "n07",
+    "type": "none",
+    "question": "How do I file an FIR at a police station?",
+    "expected": [],
+    "retrieved": [
+      239,
+      64,
+      199,
+      193,
+      240
+    ],
+    "hit": null,
+    "rank": null,
+    "found": false,
+    "citations": [],
+    "answer": "I do not have the answer to this question",
+    "answer_ok": true,
+    "grounded": null,
+    "error": null
+  },
+  {
+    "id": "n08",
+    "type": "none",
+    "question": "What is the punishment for hacking under the IT Act?",
+    "expected": [],
+    "retrieved": [
+      58,
+      324,
+      62,
+      331,
+      152
+    ],
+    "hit": null,
+    "rank": null,
+    "found": false,
+    "citations": "[]",
+    "answer": "I do not have the answer to this question",
+    "answer_ok": true,
+    "grounded": false,
+    "error": null
+  },
+  {
+    "id": "n09",
+    "type": "none",
+    "question": "What are my rights as a tenant if my landlord evicts me?",
+    "expected": [],
+    "retrieved": [
+      329,
+      35,
+      330,
+      126,
+      37
+    ],
+    "hit": null,
+    "rank": null,
+    "found": false,
+    "citations": [],
+    "answer": "I do not have the answer to this question",
+    "answer_ok": true,
     "grounded": null,
     "error": null
   }

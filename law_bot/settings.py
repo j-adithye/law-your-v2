@@ -141,7 +141,7 @@ REST_FRAMEWORK = {
         "rest_framework.throttling.ScopedRateThrottle",
     ],
     "DEFAULT_THROTTLE_RATES": {
-        "ask": "15/minute",
+        "ask": "30/minute",
         "search": "30/minute",
     },
 }
